@@ -54,7 +54,7 @@ const areaMobile = AREAS.map((a) => `      <a href="/areas/${a.slug}/">${a.name}
 const HEADER = `<header class="site-header">
   <div class="wrap nav">
     <a class="brand" href="/" aria-label="Prime Power Wash home">
-      <img class="brand__logo" src="/images/logo-dark.png" width="119" height="46" alt="Prime Power Wash" />
+      <img class="brand__logo" src="/images/logo-dark.png" width="106" height="46" alt="Prime Power Wash" />
     </a>
     <nav class="nav__links" aria-label="Primary">
       <div class="has-menu">
@@ -110,7 +110,7 @@ const FOOTER = `<footer class="site-footer">
   <div class="wrap">
     <div class="footer__top">
       <a class="brand" href="/" aria-label="Prime Power Wash home">
-        <img class="brand__logo brand__logo--footer" src="/images/logo-white.png" width="103" height="40" loading="lazy" alt="Prime Power Wash" />
+        <img class="brand__logo brand__logo--footer" src="/images/logo-white.png" width="91" height="40" loading="lazy" alt="Prime Power Wash" />
       </a>
       <nav class="footer__links" aria-label="Footer">
         <a href="/services/">Services</a><a href="/#work">Our Work</a><a href="/#about">About</a>
